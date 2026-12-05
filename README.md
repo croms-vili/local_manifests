@@ -6,6 +6,21 @@ Local manifest, helper scripts, and manual clone commands for Xiaomi 11T Pro (`v
 > - `android_kernel_xiaomi_sm8350` is left on `lineage-24.0` (already forked).
 > - `0mar99/private_keys` from the upstream manifest is private/not found and is omitted.
 
+## Sync (YAAP)
+
+```bash
+mkdir -p .repo/local_manifests
+curl -fsSL https://raw.githubusercontent.com/croms-vili/local_manifests/seventeen/local_manifest.xml -o .repo/local_manifests/local_manifest.xml
+repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
+```
+
+Or clone this repo directly into `.repo/local_manifests`:
+
+```bash
+git clone -b seventeen https://github.com/croms-vili/local_manifests.git .repo/local_manifests
+repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
+```
+
 ## Scripts
 
 ```bash
