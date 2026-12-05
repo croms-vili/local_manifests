@@ -22,6 +22,7 @@ git clone -b seventeen https://github.com/croms-vili/android_device_xiaomi_vili.
 git clone -b seventeen https://github.com/croms-vili/android_device_xiaomi_sm8350-common.git device/xiaomi/sm8350-common
 
 # Vendor trees
+git clone -b seventeen https://github.com/croms-vili/vendor_themes.git vendor/themes
 git clone -b seventeen https://github.com/croms-vili/proprietary_vendor_xiaomi_vili.git vendor/xiaomi/vili
 git clone -b seventeen https://github.com/croms-vili/proprietary_vendor_xiaomi_sm8350-common.git vendor/xiaomi/sm8350-common
 git clone -b seventeen https://github.com/croms-vili/proprietary_vendor_xiaomi_camera.git vendor/xiaomi/camera

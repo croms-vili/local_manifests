@@ -9,6 +9,7 @@ REPOS=(
   "android_device_xiaomi_vili|device/xiaomi/vili|seventeen"
   "android_device_xiaomi_sm8350-common|device/xiaomi/sm8350-common|seventeen"
   "proprietary_vendor_xiaomi_vili|vendor/xiaomi/vili|seventeen"
+  "vendor_themes|vendor/themes|seventeen"
   "proprietary_vendor_xiaomi_sm8350-common|vendor/xiaomi/sm8350-common|seventeen"
   "proprietary_vendor_xiaomi_camera|vendor/xiaomi/camera|seventeen"
   "vendor-xiaomi-vili-firmware|vendor/xiaomi/vili-firmware|seventeen"

@@ -9,6 +9,8 @@
   <project name="android_device_xiaomi_sm8350-common" path="device/xiaomi/sm8350-common" revision="seventeen" remote="croms-vili" />
 
   <!-- Vendor trees -->
+  <remove-project name="vendor_themes" />
+  <project name="vendor_themes" path="vendor/themes" revision="seventeen" remote="croms-vili" />
   <project name="proprietary_vendor_xiaomi_vili" path="vendor/xiaomi/vili" revision="seventeen" remote="croms-vili" />
   <project name="proprietary_vendor_xiaomi_sm8350-common" path="vendor/xiaomi/sm8350-common" revision="seventeen" remote="croms-vili" />
   <project name="proprietary_vendor_xiaomi_camera" path="vendor/xiaomi/camera" revision="seventeen" remote="croms-vili" />
