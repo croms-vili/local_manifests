@@ -16,10 +16,6 @@ REPOS=(
   "android_hardware_xiaomi|hardware/xiaomi|seventeen"
   "proprietary_vendor_sony_dolby|vendor/sony/dolby|seventeen"
   "android_packages_apps_LunarisDolby|packages/apps/LunarisDolby|seventeen"
-  "packages_apps_GameBar|packages/apps/GameBar|seventeen"
-  "packages_apps_TouchServices|packages/apps/TouchServices|seventeen"
-  "packages_apps_Matlog|packages/apps/Matlog|seventeen"
-  "vendor_bcr|vendor/bcr|seventeen"
 )
 
 for entry in "${REPOS[@]}"; do

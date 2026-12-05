@@ -15,10 +15,6 @@ REPOS=(
   "hardware/xiaomi|seventeen"
   "vendor/sony/dolby|seventeen"
   "packages/apps/LunarisDolby|seventeen"
-  "packages/apps/GameBar|seventeen"
-  "packages/apps/TouchServices|seventeen"
-  "packages/apps/Matlog|seventeen"
-  "vendor/bcr|seventeen"
 )
 
 for entry in "${REPOS[@]}"; do

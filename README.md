@@ -36,8 +36,4 @@ git clone -b seventeen https://github.com/croms-vili/android_hardware_xiaomi.git
 # Extras
 git clone -b seventeen https://github.com/croms-vili/proprietary_vendor_sony_dolby.git vendor/sony/dolby
 git clone -b seventeen https://github.com/croms-vili/android_packages_apps_LunarisDolby.git packages/apps/LunarisDolby
-git clone -b seventeen https://github.com/croms-vili/packages_apps_GameBar.git packages/apps/GameBar
-git clone -b seventeen https://github.com/croms-vili/packages_apps_TouchServices.git packages/apps/TouchServices
-git clone -b seventeen https://github.com/croms-vili/packages_apps_Matlog.git packages/apps/Matlog
-git clone -b seventeen https://github.com/croms-vili/vendor_bcr.git vendor/bcr
 ```
