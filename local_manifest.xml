@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="croms-vili"
+          fetch="https://github.com/croms-vili/" />
+
+  <!-- Device trees -->
+  <project name="android_device_xiaomi_vili" path="device/xiaomi/vili" revision="seventeen" remote="croms-vili" />
+  <project name="android_device_xiaomi_sm8350-common" path="device/xiaomi/sm8350-common" revision="seventeen" remote="croms-vili" />
+
+  <!-- Vendor trees -->
+  <project name="proprietary_vendor_xiaomi_vili" path="vendor/xiaomi/vili" revision="seventeen" remote="croms-vili" />
+  <project name="proprietary_vendor_xiaomi_sm8350-common" path="vendor/xiaomi/sm8350-common" revision="seventeen" remote="croms-vili" />
+  <project name="proprietary_vendor_xiaomi_camera" path="vendor/xiaomi/camera" revision="seventeen" remote="croms-vili" />
+  <project name="vendor-xiaomi-vili-firmware" path="vendor/xiaomi/vili-firmware" revision="seventeen" remote="croms-vili" />
+
+  <!-- Kernel (already forked) -->
+  <project name="android_kernel_xiaomi_sm8350" path="kernel/xiaomi/sm8350" revision="lineage-24.0" remote="croms-vili" />
+
+  <!-- Hardware sources -->
+  <project name="android_hardware_xiaomi" path="hardware/xiaomi" revision="seventeen" remote="croms-vili" />
+
+  <!-- Extras -->
+  <!-- Skipped: 0mar99/private_keys (upstream repository is private/not found) -->
+  <project name="proprietary_vendor_sony_dolby" path="vendor/sony/dolby" revision="seventeen" remote="croms-vili" />
+  <project name="android_packages_apps_LunarisDolby" path="packages/apps/LunarisDolby" revision="seventeen" remote="croms-vili" />
+  <project name="packages_apps_GameBar" path="packages/apps/GameBar" revision="seventeen" remote="croms-vili" />
+  <project name="packages_apps_TouchServices" path="packages/apps/TouchServices" revision="seventeen" remote="croms-vili" />
+  <project name="packages_apps_Matlog" path="packages/apps/Matlog" revision="seventeen" remote="croms-vili" />
+  <project name="vendor_bcr" path="vendor/bcr" revision="seventeen" remote="croms-vili" />
+
+</manifest>
