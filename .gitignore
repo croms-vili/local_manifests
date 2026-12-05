@@ -1,5 +1,6 @@
 .repo/
 device/
+frameworks/
 hardware/
 kernel/
 packages/

@@ -14,6 +14,7 @@ REPOS=(
   "vendor-xiaomi-vili-firmware|vendor/xiaomi/vili-firmware|seventeen"
   "android_kernel_xiaomi_sm8350|kernel/xiaomi/sm8350|lineage-24.0"
   "android_hardware_xiaomi|hardware/xiaomi|seventeen"
+  "frameworks_base|frameworks/base|seventeen"
   "hardware_qcom-caf_common|hardware/qcom-caf/common|seventeen"
   "proprietary_vendor_sony_dolby|vendor/sony/dolby|seventeen"
   "android_packages_apps_LunarisDolby|packages/apps/LunarisDolby|seventeen"

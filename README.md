@@ -30,6 +30,9 @@ git clone -b seventeen https://github.com/croms-vili/vendor-xiaomi-vili-firmware
 # Kernel (already forked)
 git clone -b lineage-24.0 https://github.com/croms-vili/android_kernel_xiaomi_sm8350.git kernel/xiaomi/sm8350
 
+# Frameworks
+git clone -b seventeen https://github.com/croms-vili/frameworks_base.git frameworks/base
+
 # Hardware sources
 git clone -b seventeen https://github.com/croms-vili/android_hardware_xiaomi.git hardware/xiaomi
 git clone -b seventeen https://github.com/croms-vili/hardware_qcom-caf_common.git hardware/qcom-caf/common
