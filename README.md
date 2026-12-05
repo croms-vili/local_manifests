@@ -58,18 +58,19 @@ m yaap -j$(nproc --all)
 
 ---
 
-## Alternative: Standalone Clone Scripts
+## Alternative: Standalone Clone Script
 
 If syncing or cloning trees manually outside `repo`:
 
 ```bash
-chmod +x clone_all.sh update_all.sh
+# Default shallow clone on branch seventeen
+curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/seventeen/clone_all.sh | bash
 
-# Clone all repositories
-./clone_all.sh
+# Full history clone for all repositories
+curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/seventeen/clone_all.sh | bash -s -- --full
 
-# Fetch and fast-forward pull all repositories
-./update_all.sh
+# Sync / update all repositories
+curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/seventeen/update_all.sh | bash
 ```
 
 ---

@@ -2,7 +2,18 @@
 set -euo pipefail
 
 BASE_URL="https://github.com/croms-vili"
-ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ -n "${BASH_SOURCE[0]:-}" ]]; then
+  ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+else
+  ROOT_DIR="$PWD"
+fi
+
+FULL_CLONE=false
+for arg in "$@"; do
+  case "$arg" in
+    --full) FULL_CLONE=true ;;
+  esac
+done
 
 # Format: "repo_name|local_path|branch"
 REPOS=(
@@ -30,7 +41,11 @@ for entry in "${REPOS[@]}"; do
   fi
   mkdir -p "$(dirname "$target")"
   echo "[CLONE] $BASE_URL/$repo.git ($branch) -> $path"
-  git clone -b "$branch" "$BASE_URL/$repo.git" "$target"
+  if [[ "$FULL_CLONE" == true ]]; then
+    git clone -b "$branch" "$BASE_URL/$repo.git" "$target"
+  else
+    git clone --depth=1 -b "$branch" "$BASE_URL/$repo.git" "$target"
+  fi
 done
 
 echo "Done cloning all repositories."
