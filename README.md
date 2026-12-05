@@ -32,6 +32,7 @@ git clone -b lineage-24.0 https://github.com/croms-vili/android_kernel_xiaomi_sm
 
 # Hardware sources
 git clone -b seventeen https://github.com/croms-vili/android_hardware_xiaomi.git hardware/xiaomi
+git clone -b seventeen https://github.com/croms-vili/hardware_qcom-caf_common.git hardware/qcom-caf/common
 
 # Extras
 git clone -b seventeen https://github.com/croms-vili/proprietary_vendor_sony_dolby.git vendor/sony/dolby

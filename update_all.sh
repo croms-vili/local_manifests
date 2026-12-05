@@ -13,6 +13,7 @@ REPOS=(
   "vendor/xiaomi/vili-firmware|seventeen"
   "kernel/xiaomi/sm8350|lineage-24.0"
   "hardware/xiaomi|seventeen"
+  "hardware/qcom-caf/common|seventeen"
   "vendor/sony/dolby|seventeen"
   "packages/apps/LunarisDolby|seventeen"
 )
