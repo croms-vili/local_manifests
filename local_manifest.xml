@@ -9,8 +9,6 @@
   <project name="android_device_xiaomi_sm8350-common" path="device/xiaomi/sm8350-common" revision="seventeen" remote="croms-vili" />
 
   <!-- Vendor trees -->
-  <remove-project name="vendor_themes" />
-  <project name="vendor_themes" path="vendor/themes" revision="seventeen" remote="croms-vili" />
   <project name="proprietary_vendor_xiaomi_vili" path="vendor/xiaomi/vili" revision="seventeen" remote="croms-vili" />
   <project name="proprietary_vendor_xiaomi_sm8350-common" path="vendor/xiaomi/sm8350-common" revision="seventeen" remote="croms-vili" />
   <project name="proprietary_vendor_xiaomi_camera" path="vendor/xiaomi/camera" revision="seventeen" remote="croms-vili" />
@@ -19,44 +17,12 @@
   <!-- Kernel (already forked) -->
   <project name="android_kernel_xiaomi_sm8350" path="kernel/xiaomi/sm8350" revision="lineage-24.0" remote="croms-vili" />
 
-  <!-- Frameworks -->
-  <remove-project name="frameworks_base" />
-  <project name="frameworks_base" path="frameworks/base" revision="seventeen" remote="croms-vili" />
-
   <!-- Hardware sources -->
   <project name="android_hardware_xiaomi" path="hardware/xiaomi" revision="seventeen" remote="croms-vili" />
   <remove-project name="android_hardware_qcom_audio" path="hardware/qcom-caf/sm8350/audio" />
   <project name="android_hardware_qcom_audio" path="hardware/qcom-caf/sm8350/audio" groups="qcom,lahaina" revision="lineage-24.0-caf-sm8350" remote="lineage" />
   <remove-project name="android_vendor_qcom_opensource_audio-hal_st-hal" />
   <project name="android_vendor_qcom_opensource_audio-hal_st-hal" path="vendor/qcom/opensource/audio-hal/st-hal" groups="qcom,lahaina" revision="lineage-24.0" remote="lineage" />
-  <remove-project name="hardware_qcom-caf_common" />
-  <project name="hardware_qcom-caf_common" path="hardware/qcom-caf/common" revision="seventeen" remote="croms-vili">
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8953/Android.mk" />
-    <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/msm8996/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8996/Android.mk" />
-    <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/msm8998/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8998/Android.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm660/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sdm660/Android.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm845/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sdm845/Android.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8150/Android.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8250/Android.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8350/Android.mk" />
-    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8450/audio/Android.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8450/Android.mk" />
-    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8550/audio/Android.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8550/Android.mk" />
-    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8650/audio/Android.mk" />
-    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8650/Android.bp" />
-    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8650/Android.mk" />
-  </project>
 
   <!-- Extras -->
   <project name="proprietary_vendor_sony_dolby" path="vendor/sony/dolby" revision="seventeen" remote="croms-vili" />
