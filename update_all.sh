@@ -14,7 +14,7 @@ REPOS=(
   "device/xiaomi/sm8350-common|lunaris-16"
 
   # Kernel
-  "kernel/xiaomi/sm8350|lineage-24.0"
+  "kernel/xiaomi/sm8350|lineage-23.2"
 
   # Vendor Trees
   "vendor/xiaomi/vili|lineage-23.2"

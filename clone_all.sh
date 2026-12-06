@@ -23,7 +23,7 @@ REPOS=(
   "$BASE_URL/android_device_xiaomi_sm8350-common.git|device/xiaomi/sm8350-common|lunaris-16"
 
   # Kernel
-  "$BASE_URL/android_kernel_xiaomi_sm8350.git|kernel/xiaomi/sm8350|lineage-24.0"
+  "$BASE_URL/android_kernel_xiaomi_sm8350.git|kernel/xiaomi/sm8350|lineage-23.2"
 
   # Vendor Trees
   "$BASE_URL/proprietary_vendor_xiaomi_vili.git|vendor/xiaomi/vili|lineage-23.2"

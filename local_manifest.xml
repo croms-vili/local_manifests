@@ -22,7 +22,7 @@
   <project path="kernel/xiaomi/sm8350"
            name="android_kernel_xiaomi_sm8350"
            remote="croms-vili"
-           revision="lineage-24.0" />
+           revision="lineage-23.2" />
 
   <!-- Vendor Trees -->
   <project path="vendor/xiaomi/vili"

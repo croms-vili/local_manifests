@@ -7,7 +7,7 @@ Local manifest, helper scripts, and build guide for **Lunaris-AOSP (`16.2`)** on
 
 > **Notes**
 > - `android_device_xiaomi_vili` and `android_device_xiaomi_sm8350-common` are on branch `lunaris-16`.
-> - `android_kernel_xiaomi_sm8350` is on branch `lineage-24.0` (with BakaSU manual hooks).
+> - `android_kernel_xiaomi_sm8350` is on branch `lineage-23.2`.
 > - `0mar99/private_keys` from the upstream manifest is omitted.
 
 ---
