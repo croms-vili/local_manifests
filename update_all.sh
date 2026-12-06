@@ -41,8 +41,7 @@ for entry in "${REPOS[@]}"; do
 
   echo "[UPDATE] $path ($branch)"
   git -C "$target" fetch origin "$branch"
-  git -C "$target" checkout "$branch"
-  git -C "$target" pull --ff-only origin "$branch"
+  git -C "$target" checkout -B "$branch" FETCH_HEAD
 done
 
 echo "Done updating all repositories."
