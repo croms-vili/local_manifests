@@ -10,11 +10,11 @@ fi
 # Format: "local_path|branch"
 REPOS=(
   # Device Trees
-  "device/xiaomi/vili|lune"
-  "device/xiaomi/sm8350-common|lune"
+  "device/xiaomi/vili|lunaris-16"
+  "device/xiaomi/sm8350-common|lunaris-16"
 
   # Kernel
-  "kernel/xiaomi/sm8350|lineage-23.2"
+  "kernel/xiaomi/sm8350|lineage-24.0"
 
   # Vendor Trees
   "vendor/xiaomi/vili|lineage-23.2"

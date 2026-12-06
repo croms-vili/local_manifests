@@ -3,10 +3,11 @@
 Local manifest, helper scripts, and build guide for **Lunaris-AOSP (`16.2`)** on Xiaomi 11T Pro (`vili`) powered by Qualcomm Snapdragon 888 (`sm8350`).
 
 * **Manifest:** [https://github.com/Lunaris-AOSP/android](https://github.com/Lunaris-AOSP/android) (Branch: `16.2`)
-* **Target Repositories:** [croms-vili](https://github.com/croms-vili) (Branch: `lune` / `16` / `lineage-23.2`)
+* **Target Repositories:** [croms-vili](https://github.com/croms-vili) (Branch: `lunaris-16` / `16` / `lineage-23.2`)
 
 > **Notes**
-> - `android_device_xiaomi_vili` and `android_device_xiaomi_sm8350-common` are on branch `lune` (from `AOSP-for-vili`).
+> - `android_device_xiaomi_vili` and `android_device_xiaomi_sm8350-common` are on branch `lunaris-16`.
+> - `android_kernel_xiaomi_sm8350` is on branch `lineage-24.0` (with BakaSU manual hooks).
 > - `0mar99/private_keys` from the upstream manifest is omitted.
 
 ---
@@ -30,12 +31,12 @@ repo init -u https://github.com/Lunaris-AOSP/android -b 16.2 --git-lfs
 ### 2. Add Local Manifest
 Clone this repository directly into `.repo/local_manifests/`:
 ```bash
-git clone https://github.com/croms-vili/local_manifests.git -b lune .repo/local_manifests
+git clone https://github.com/croms-vili/local_manifests.git -b lunaris-16 .repo/local_manifests
 ```
 *(Alternatively, download `local_manifest.xml` into `.repo/local_manifests/local_manifest.xml`:)*
 ```bash
 mkdir -p .repo/local_manifests
-curl -fsSL https://raw.githubusercontent.com/croms-vili/local_manifests/lune/local_manifest.xml -o .repo/local_manifests/local_manifest.xml
+curl -fsSL https://raw.githubusercontent.com/croms-vili/local_manifests/lunaris-16/local_manifest.xml -o .repo/local_manifests/local_manifest.xml
 ```
 
 ### 3. Sync Source Code
@@ -63,12 +64,12 @@ m bacon -j$(nproc --all)
 If syncing or cloning trees manually outside `repo`:
 
 ```bash
-# Default shallow clone on branch lune
-curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/lune/clone_all.sh | bash
+# Default shallow clone on branch lunaris-16
+curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/lunaris-16/clone_all.sh | bash
 
 # Full history clone for all repositories
-curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/lune/clone_all.sh | bash -s -- --full
+curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/lunaris-16/clone_all.sh | bash -s -- --full
 
 # Sync / update all repositories
-curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/lune/update_all.sh | bash
+curl -sL https://raw.githubusercontent.com/croms-vili/local_manifests/lunaris-16/update_all.sh | bash
 ```

@@ -19,11 +19,11 @@ done
 # Format: "repo_url_or_name|local_path|branch"
 REPOS=(
   # Device Trees
-  "$BASE_URL/android_device_xiaomi_vili.git|device/xiaomi/vili|lune"
-  "$BASE_URL/android_device_xiaomi_sm8350-common.git|device/xiaomi/sm8350-common|lune"
+  "$BASE_URL/android_device_xiaomi_vili.git|device/xiaomi/vili|lunaris-16"
+  "$BASE_URL/android_device_xiaomi_sm8350-common.git|device/xiaomi/sm8350-common|lunaris-16"
 
   # Kernel
-  "$BASE_URL/android_kernel_xiaomi_sm8350.git|kernel/xiaomi/sm8350|lineage-23.2"
+  "$BASE_URL/android_kernel_xiaomi_sm8350.git|kernel/xiaomi/sm8350|lineage-24.0"
 
   # Vendor Trees
   "$BASE_URL/proprietary_vendor_xiaomi_vili.git|vendor/xiaomi/vili|lineage-23.2"
