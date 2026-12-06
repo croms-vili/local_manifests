@@ -27,6 +27,8 @@
   <project name="android_hardware_xiaomi" path="hardware/xiaomi" revision="seventeen" remote="croms-vili" />
   <remove-project name="android_hardware_qcom_audio" path="hardware/qcom-caf/sm8350/audio" />
   <project name="android_hardware_qcom_audio" path="hardware/qcom-caf/sm8350/audio" groups="qcom,lahaina" revision="lineage-24.0-caf-sm8350" remote="lineage" />
+  <remove-project name="android_vendor_qcom_opensource_audio-hal_st-hal" />
+  <project name="android_vendor_qcom_opensource_audio-hal_st-hal" path="vendor/qcom/opensource/audio-hal/st-hal" groups="qcom,lahaina" revision="lineage-24.0" remote="lineage" />
   <remove-project name="hardware_qcom-caf_common" />
   <project name="hardware_qcom-caf_common" path="hardware/qcom-caf/common" revision="seventeen" remote="croms-vili">
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
