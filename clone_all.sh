@@ -17,14 +17,23 @@ done
 
 # Format: "repo_name|local_path|branch"
 REPOS=(
+  # Device Trees
   "android_device_xiaomi_vili|device/xiaomi/vili|seventeen"
   "android_device_xiaomi_sm8350-common|device/xiaomi/sm8350-common|seventeen"
+
+  # Kernel
+  "android_kernel_xiaomi_sm8350|kernel/xiaomi/sm8350|lineage-24.0"
+
+  # Vendor Trees
   "proprietary_vendor_xiaomi_vili|vendor/xiaomi/vili|seventeen"
   "proprietary_vendor_xiaomi_sm8350-common|vendor/xiaomi/sm8350-common|seventeen"
   "proprietary_vendor_xiaomi_camera|vendor/xiaomi/camera|seventeen"
   "vendor-xiaomi-vili-firmware|vendor/xiaomi/vili-firmware|seventeen"
-  "android_kernel_xiaomi_sm8350|kernel/xiaomi/sm8350|lineage-24.0"
+
+  # Hardware
   "android_hardware_xiaomi|hardware/xiaomi|seventeen"
+
+  # Extras (Dolby)
   "proprietary_vendor_sony_dolby|vendor/sony/dolby|seventeen"
   "android_packages_apps_LunarisDolby|packages/apps/LunarisDolby|seventeen"
 )
@@ -32,12 +41,15 @@ REPOS=(
 for entry in "${REPOS[@]}"; do
   IFS="|" read -r repo path branch <<< "$entry"
   target="$ROOT_DIR/$path"
+
   if [[ -d "$target/.git" ]]; then
-    echo "[SKIP] $path already exists"
+    echo "[SKIP]   $path already exists"
     continue
   fi
+
   mkdir -p "$(dirname "$target")"
-  echo "[CLONE] $BASE_URL/$repo.git ($branch) -> $path"
+  echo "[CLONE]  $BASE_URL/$repo.git ($branch) -> $path"
+
   if [[ "$FULL_CLONE" == true ]]; then
     git clone -b "$branch" "$BASE_URL/$repo.git" "$target"
   else

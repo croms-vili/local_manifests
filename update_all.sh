@@ -9,14 +9,23 @@ fi
 
 # Format: "local_path|branch"
 REPOS=(
+  # Device Trees
   "device/xiaomi/vili|seventeen"
   "device/xiaomi/sm8350-common|seventeen"
+
+  # Kernel
+  "kernel/xiaomi/sm8350|lineage-24.0"
+
+  # Vendor Trees
   "vendor/xiaomi/vili|seventeen"
   "vendor/xiaomi/sm8350-common|seventeen"
   "vendor/xiaomi/camera|seventeen"
   "vendor/xiaomi/vili-firmware|seventeen"
-  "kernel/xiaomi/sm8350|lineage-24.0"
+
+  # Hardware
   "hardware/xiaomi|seventeen"
+
+  # Extras (Dolby)
   "vendor/sony/dolby|seventeen"
   "packages/apps/LunarisDolby|seventeen"
 )
@@ -24,10 +33,12 @@ REPOS=(
 for entry in "${REPOS[@]}"; do
   IFS="|" read -r path branch <<< "$entry"
   target="$ROOT_DIR/$path"
+
   if [[ ! -d "$target/.git" ]]; then
-    echo "[WARN] $path is not cloned yet, skipping"
+    echo "[WARN]   $path is not cloned yet, skipping"
     continue
   fi
+
   echo "[UPDATE] $path ($branch)"
   git -C "$target" fetch origin "$branch"
   git -C "$target" checkout "$branch"
