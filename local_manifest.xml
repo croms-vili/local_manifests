@@ -62,14 +62,4 @@
            remote="croms-vili"
            revision="16" />
 
-  <project path="packages/apps/GameBar"
-           name="kenway214/packages_apps_GameBar"
-           remote="github-ext"
-           revision="lineage-23.2" />
-
-  <project path="packages/apps/TouchServices"
-           name="AOSP-for-vili/packages_apps_TouchServices"
-           remote="github-ext"
-           revision="lineage-23.2" />
-
 </manifest>

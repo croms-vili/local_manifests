@@ -28,8 +28,6 @@ REPOS=(
   # Extras
   "vendor/sony/dolby|16-Lunaris"
   "packages/apps/LunarisDolby|16"
-  "packages/apps/GameBar|lineage-23.2"
-  "packages/apps/TouchServices|lineage-23.2"
 )
 
 for entry in "${REPOS[@]}"; do

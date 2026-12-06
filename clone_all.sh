@@ -37,8 +37,6 @@ REPOS=(
   # Extras
   "$BASE_URL/proprietary_vendor_sony_dolby.git|vendor/sony/dolby|16-Lunaris"
   "$BASE_URL/android_packages_apps_LunarisDolby.git|packages/apps/LunarisDolby|16"
-  "$GITHUB_URL/kenway214/packages_apps_GameBar.git|packages/apps/GameBar|lineage-23.2"
-  "$GITHUB_URL/AOSP-for-vili/packages_apps_TouchServices.git|packages/apps/TouchServices|lineage-23.2"
 )
 
 for entry in "${REPOS[@]}"; do
