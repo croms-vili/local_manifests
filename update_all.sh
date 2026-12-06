@@ -42,6 +42,9 @@ for entry in "${REPOS[@]}"; do
   echo "[UPDATE] $path ($branch)"
   git -C "$target" fetch origin "$branch"
   git -C "$target" checkout -B "$branch" FETCH_HEAD
+  if [[ -f "$target/.gitmodules" ]]; then
+    git -C "$target" submodule update --init --recursive
+  fi
 done
 
 echo "Done updating all repositories."
