@@ -2,11 +2,12 @@
 
 Local manifest, helper scripts, and build guide for **YAAP (`seventeen`)** on Xiaomi 11T Pro (`vili`) powered by Qualcomm Snapdragon 888 (`sm8350`).
 
-* **YAAP Manifest:** [https://github.com/yaap/manifest](https://github.com/yaap/manifest) (Branch: `seventeen`)
+* **Manifest:** [https://github.com/croms-vili/manifest](https://github.com/croms-vili/manifest) (Fork of [`yaap/manifest`](https://github.com/yaap/manifest), Branch: `seventeen`)
 * **Target Repositories:** [croms-vili](https://github.com/croms-vili) (Branch: `seventeen`)
 
 > **Notes**
 > - `android_kernel_xiaomi_sm8350` is on branch `lineage-24.0`.
+> - `hardware/qcom-caf/sm8350/audio` (`lineage-24.0-caf-sm8350`) and `vendor/qcom/opensource/audio-hal/st-hal` (`lineage-24.0`) are overridden from LineageOS.
 > - `0mar99/private_keys` from the upstream manifest is omitted.
 
 ---
@@ -22,9 +23,9 @@ Local manifest, helper scripts, and build guide for **YAAP (`seventeen`)** on Xi
 ## Quick Setup & Build Instructions
 
 ### 1. Initialize YAAP Source Tree
-In your working build directory, initialize the YAAP manifest on branch `seventeen`:
+In your working build directory, initialize the forked manifest on branch `seventeen`:
 ```bash
-repo init -u https://github.com/yaap/manifest.git -b seventeen --git-lfs
+repo init -u https://github.com/croms-vili/manifest.git -b seventeen --git-lfs
 ```
 
 ### 2. Add Local Manifest
@@ -125,3 +126,5 @@ git clone https://github.com/croms-vili/android_packages_apps_LunarisDolby.git -
 | 11 | `hardware/qcom-caf/common` | [`hardware_qcom-caf_common`](https://github.com/croms-vili/hardware_qcom-caf_common) | `seventeen` |
 | 12 | `vendor/sony/dolby` | [`proprietary_vendor_sony_dolby`](https://github.com/croms-vili/proprietary_vendor_sony_dolby) | `seventeen` |
 | 13 | `packages/apps/LunarisDolby` | [`android_packages_apps_LunarisDolby`](https://github.com/croms-vili/android_packages_apps_LunarisDolby) | `seventeen` |
+| 14 | `hardware/qcom-caf/sm8350/audio` | [`android_hardware_qcom_audio`](https://github.com/LineageOS/android_hardware_qcom_audio) | `lineage-24.0-caf-sm8350` |
+| 15 | `vendor/qcom/opensource/audio-hal/st-hal` | [`android_vendor_qcom_opensource_audio-hal_st-hal`](https://github.com/LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal) | `lineage-24.0` |
