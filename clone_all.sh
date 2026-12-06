@@ -2,6 +2,7 @@
 set -euo pipefail
 
 BASE_URL="https://github.com/croms-vili"
+GITHUB_URL="https://github.com"
 if [[ -n "${BASH_SOURCE[0]:-}" ]]; then
   ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 else
@@ -15,31 +16,33 @@ for arg in "$@"; do
   esac
 done
 
-# Format: "repo_name|local_path|branch"
+# Format: "repo_url_or_name|local_path|branch"
 REPOS=(
   # Device Trees
-  "android_device_xiaomi_vili|device/xiaomi/vili|seventeen"
-  "android_device_xiaomi_sm8350-common|device/xiaomi/sm8350-common|seventeen"
+  "$BASE_URL/android_device_xiaomi_vili.git|device/xiaomi/vili|lune"
+  "$BASE_URL/android_device_xiaomi_sm8350-common.git|device/xiaomi/sm8350-common|lune"
 
   # Kernel
-  "android_kernel_xiaomi_sm8350|kernel/xiaomi/sm8350|lineage-24.0"
+  "$BASE_URL/android_kernel_xiaomi_sm8350.git|kernel/xiaomi/sm8350|lineage-23.2"
 
   # Vendor Trees
-  "proprietary_vendor_xiaomi_vili|vendor/xiaomi/vili|seventeen"
-  "proprietary_vendor_xiaomi_sm8350-common|vendor/xiaomi/sm8350-common|seventeen"
-  "proprietary_vendor_xiaomi_camera|vendor/xiaomi/camera|seventeen"
-  "vendor-xiaomi-vili-firmware|vendor/xiaomi/vili-firmware|seventeen"
+  "$BASE_URL/proprietary_vendor_xiaomi_vili.git|vendor/xiaomi/vili|lineage-23.2"
+  "$BASE_URL/proprietary_vendor_xiaomi_sm8350-common.git|vendor/xiaomi/sm8350-common|derp-16.2"
+  "$BASE_URL/proprietary_vendor_xiaomi_camera.git|vendor/xiaomi/camera|lineage-23.2"
+  "$BASE_URL/vendor-xiaomi-vili-firmware.git|vendor/xiaomi/vili-firmware|seventeen"
 
   # Hardware
-  "android_hardware_xiaomi|hardware/xiaomi|seventeen"
+  "$BASE_URL/android_hardware_xiaomi.git|hardware/xiaomi|lineage-23.2"
 
-  # Extras (Dolby)
-  "proprietary_vendor_sony_dolby|vendor/sony/dolby|seventeen"
-  "android_packages_apps_LunarisDolby|packages/apps/LunarisDolby|seventeen"
+  # Extras
+  "$BASE_URL/proprietary_vendor_sony_dolby.git|vendor/sony/dolby|16-Lunaris"
+  "$BASE_URL/android_packages_apps_LunarisDolby.git|packages/apps/LunarisDolby|16"
+  "$GITHUB_URL/kenway214/packages_apps_GameBar.git|packages/apps/GameBar|lineage-23.2"
+  "$GITHUB_URL/AOSP-for-vili/packages_apps_TouchServices.git|packages/apps/TouchServices|lineage-23.2"
 )
 
 for entry in "${REPOS[@]}"; do
-  IFS="|" read -r repo path branch <<< "$entry"
+  IFS="|" read -r repo_url path branch <<< "$entry"
   target="$ROOT_DIR/$path"
 
   if [[ -d "$target/.git" ]]; then
@@ -48,12 +51,12 @@ for entry in "${REPOS[@]}"; do
   fi
 
   mkdir -p "$(dirname "$target")"
-  echo "[CLONE]  $BASE_URL/$repo.git ($branch) -> $path"
+  echo "[CLONE]  $repo_url ($branch) -> $path"
 
   if [[ "$FULL_CLONE" == true ]]; then
-    git clone -b "$branch" "$BASE_URL/$repo.git" "$target"
+    git clone -b "$branch" "$repo_url" "$target"
   else
-    git clone --depth=1 -b "$branch" "$BASE_URL/$repo.git" "$target"
+    git clone --depth=1 -b "$branch" "$repo_url" "$target"
   fi
 done
 

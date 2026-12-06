@@ -4,38 +4,41 @@
   <remote name="croms-vili"
           fetch="https://github.com/croms-vili/" />
 
+  <remote name="github"
+          fetch="https://github.com/" />
+
   <!-- Device Trees -->
   <project path="device/xiaomi/vili"
            name="android_device_xiaomi_vili"
            remote="croms-vili"
-           revision="seventeen" />
+           revision="lune" />
 
   <project path="device/xiaomi/sm8350-common"
            name="android_device_xiaomi_sm8350-common"
            remote="croms-vili"
-           revision="seventeen" />
+           revision="lune" />
 
   <!-- Kernel -->
   <project path="kernel/xiaomi/sm8350"
            name="android_kernel_xiaomi_sm8350"
            remote="croms-vili"
-           revision="lineage-24.0" />
+           revision="lineage-23.2" />
 
   <!-- Vendor Trees -->
   <project path="vendor/xiaomi/vili"
            name="proprietary_vendor_xiaomi_vili"
            remote="croms-vili"
-           revision="seventeen" />
+           revision="lineage-23.2" />
 
   <project path="vendor/xiaomi/sm8350-common"
            name="proprietary_vendor_xiaomi_sm8350-common"
            remote="croms-vili"
-           revision="seventeen" />
+           revision="derp-16.2" />
 
   <project path="vendor/xiaomi/camera"
            name="proprietary_vendor_xiaomi_camera"
            remote="croms-vili"
-           revision="seventeen" />
+           revision="lineage-23.2" />
 
   <project path="vendor/xiaomi/vili-firmware"
            name="vendor-xiaomi-vili-firmware"
@@ -46,17 +49,27 @@
   <project path="hardware/xiaomi"
            name="android_hardware_xiaomi"
            remote="croms-vili"
-           revision="seventeen" />
+           revision="lineage-23.2" />
 
-  <!-- Extras (Dolby) -->
+  <!-- Extras -->
   <project path="vendor/sony/dolby"
            name="proprietary_vendor_sony_dolby"
            remote="croms-vili"
-           revision="seventeen" />
+           revision="16-Lunaris" />
 
   <project path="packages/apps/LunarisDolby"
            name="android_packages_apps_LunarisDolby"
            remote="croms-vili"
-           revision="seventeen" />
+           revision="16" />
+
+  <project path="packages/apps/GameBar"
+           name="kenway214/packages_apps_GameBar"
+           remote="github"
+           revision="lineage-23.2" />
+
+  <project path="packages/apps/TouchServices"
+           name="AOSP-for-vili/packages_apps_TouchServices"
+           remote="github"
+           revision="lineage-23.2" />
 
 </manifest>

@@ -10,24 +10,26 @@ fi
 # Format: "local_path|branch"
 REPOS=(
   # Device Trees
-  "device/xiaomi/vili|seventeen"
-  "device/xiaomi/sm8350-common|seventeen"
+  "device/xiaomi/vili|lune"
+  "device/xiaomi/sm8350-common|lune"
 
   # Kernel
-  "kernel/xiaomi/sm8350|lineage-24.0"
+  "kernel/xiaomi/sm8350|lineage-23.2"
 
   # Vendor Trees
-  "vendor/xiaomi/vili|seventeen"
-  "vendor/xiaomi/sm8350-common|seventeen"
-  "vendor/xiaomi/camera|seventeen"
+  "vendor/xiaomi/vili|lineage-23.2"
+  "vendor/xiaomi/sm8350-common|derp-16.2"
+  "vendor/xiaomi/camera|lineage-23.2"
   "vendor/xiaomi/vili-firmware|seventeen"
 
   # Hardware
-  "hardware/xiaomi|seventeen"
+  "hardware/xiaomi|lineage-23.2"
 
-  # Extras (Dolby)
-  "vendor/sony/dolby|seventeen"
-  "packages/apps/LunarisDolby|seventeen"
+  # Extras
+  "vendor/sony/dolby|16-Lunaris"
+  "packages/apps/LunarisDolby|16"
+  "packages/apps/GameBar|lineage-23.2"
+  "packages/apps/TouchServices|lineage-23.2"
 )
 
 for entry in "${REPOS[@]}"; do
