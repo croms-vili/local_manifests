@@ -4,28 +4,59 @@
   <remote name="croms-vili"
           fetch="https://github.com/croms-vili/" />
 
-  <!-- Device trees -->
-  <project name="android_device_xiaomi_vili" path="device/xiaomi/vili" revision="seventeen" remote="croms-vili" />
-  <project name="android_device_xiaomi_sm8350-common" path="device/xiaomi/sm8350-common" revision="seventeen" remote="croms-vili" />
+  <!-- Device Trees -->
+  <project path="device/xiaomi/vili"
+           name="android_device_xiaomi_vili"
+           remote="croms-vili"
+           revision="seventeen" />
 
-  <!-- Vendor trees -->
-  <project name="proprietary_vendor_xiaomi_vili" path="vendor/xiaomi/vili" revision="seventeen" remote="croms-vili" />
-  <project name="proprietary_vendor_xiaomi_sm8350-common" path="vendor/xiaomi/sm8350-common" revision="seventeen" remote="croms-vili" />
-  <project name="proprietary_vendor_xiaomi_camera" path="vendor/xiaomi/camera" revision="seventeen" remote="croms-vili" />
-  <project name="vendor-xiaomi-vili-firmware" path="vendor/xiaomi/vili-firmware" revision="seventeen" remote="croms-vili" />
+  <project path="device/xiaomi/sm8350-common"
+           name="android_device_xiaomi_sm8350-common"
+           remote="croms-vili"
+           revision="seventeen" />
 
-  <!-- Kernel (already forked) -->
-  <project name="android_kernel_xiaomi_sm8350" path="kernel/xiaomi/sm8350" revision="lineage-24.0" remote="croms-vili" />
+  <!-- Kernel -->
+  <project path="kernel/xiaomi/sm8350"
+           name="android_kernel_xiaomi_sm8350"
+           remote="croms-vili"
+           revision="lineage-24.0" />
 
-  <!-- Hardware sources -->
-  <project name="android_hardware_xiaomi" path="hardware/xiaomi" revision="seventeen" remote="croms-vili" />
-  <remove-project name="android_hardware_qcom_audio" path="hardware/qcom-caf/sm8350/audio" />
-  <project name="android_hardware_qcom_audio" path="hardware/qcom-caf/sm8350/audio" groups="qcom,lahaina" revision="lineage-24.0-caf-sm8350" remote="lineage" />
-  <remove-project name="android_vendor_qcom_opensource_audio-hal_st-hal" />
-  <project name="android_vendor_qcom_opensource_audio-hal_st-hal" path="vendor/qcom/opensource/audio-hal/st-hal" groups="qcom,lahaina" revision="lineage-24.0" remote="lineage" />
+  <!-- Vendor Trees -->
+  <project path="vendor/xiaomi/vili"
+           name="proprietary_vendor_xiaomi_vili"
+           remote="croms-vili"
+           revision="seventeen" />
 
-  <!-- Extras -->
-  <project name="proprietary_vendor_sony_dolby" path="vendor/sony/dolby" revision="seventeen" remote="croms-vili" />
-  <project name="android_packages_apps_LunarisDolby" path="packages/apps/LunarisDolby" revision="seventeen" remote="croms-vili" />
+  <project path="vendor/xiaomi/sm8350-common"
+           name="proprietary_vendor_xiaomi_sm8350-common"
+           remote="croms-vili"
+           revision="seventeen" />
+
+  <project path="vendor/xiaomi/camera"
+           name="proprietary_vendor_xiaomi_camera"
+           remote="croms-vili"
+           revision="seventeen" />
+
+  <project path="vendor/xiaomi/vili-firmware"
+           name="vendor-xiaomi-vili-firmware"
+           remote="croms-vili"
+           revision="seventeen" />
+
+  <!-- Hardware -->
+  <project path="hardware/xiaomi"
+           name="android_hardware_xiaomi"
+           remote="croms-vili"
+           revision="seventeen" />
+
+  <!-- Extras (Dolby) -->
+  <project path="vendor/sony/dolby"
+           name="proprietary_vendor_sony_dolby"
+           remote="croms-vili"
+           revision="seventeen" />
+
+  <project path="packages/apps/LunarisDolby"
+           name="android_packages_apps_LunarisDolby"
+           remote="croms-vili"
+           revision="seventeen" />
 
 </manifest>
